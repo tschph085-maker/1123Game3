@@ -105,6 +105,7 @@ func button(text: String, action: Callable, primary: bool = false) -> Button:
 	b.add_theme_font_size_override("font_size", 25)
 	b.add_theme_color_override("font_color", Color("fff9ec") if primary else COLORS.ink)
 	b.add_theme_color_override("font_hover_color", COLORS.ink)
+	b.add_theme_color_override("font_disabled_color", Color("655b4e"))
 	b.add_theme_color_override("font_focus_color", Color("fff9ec") if primary else COLORS.ink)
 	b.add_theme_stylebox_override("normal", style(COLORS.sage if primary else Color("f4e6ca"), Color("ddccb1"),12))
 	b.add_theme_stylebox_override("hover", style(Color("ecd8ad"), COLORS.brick,12))
@@ -134,14 +135,14 @@ func make_world():
 	e.background_color = Color("dce5d2")
 	e.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	e.ambient_light_color = Color("fff0d3")
-	e.ambient_light_energy = 0.45
+	e.ambient_light_energy = 0.22
 	e.tonemap_mode = Environment.TONE_MAPPER_LINEAR
 	env.environment = e
 	add_child(env)
 	var sun = DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-55,-30,-20)
-	sun.light_color = Color("fff1d2")
-	sun.light_energy = 0.8
+	sun.light_color = Color("fff8ed")
+	sun.light_energy = 0.48
 	sun.shadow_enabled = true
 	sun.directional_shadow_max_distance = 45
 	add_child(sun)
@@ -526,6 +527,11 @@ func number_input(value: int, maximum: int = 500, step: int = 1) -> SpinBox:
 	n.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	n.add_theme_font_size_override("font_size",32)
 	n.get_line_edit().add_theme_font_size_override("font_size",32)
+	n.get_line_edit().add_theme_color_override("font_color",COLORS.ink)
+	n.get_line_edit().add_theme_color_override("font_uneditable_color",COLORS.muted)
+	n.get_line_edit().add_theme_color_override("caret_color",COLORS.ink)
+	n.get_line_edit().add_theme_stylebox_override("normal",style(Color("fffaf0"),Color("b8a78d"),10))
+	n.get_line_edit().add_theme_stylebox_override("focus",style(Color("fffaf0"),COLORS.brick,10))
 	n.get_line_edit().alignment=HORIZONTAL_ALIGNMENT_CENTER
 	n.get_line_edit().virtual_keyboard_type=LineEdit.KEYBOARD_TYPE_NUMBER
 	return n
