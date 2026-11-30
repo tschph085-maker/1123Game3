@@ -1,0 +1,13 @@
+Original asset register — version 1.0
+Creator: this project, procedurally authored with Blender/Python and Godot.
+
+town.glb: 3D layered paper shop facades, arches, trees, cart, tofu, wooden tops, cash register, teaching banknote, coins. Original geometry; MIT. Nine material batches for browser performance.
+child.glb: original paper child motif; player, guide and shopkeeper instances. MIT.
+../../blender/DaxiPaperTown.blend: editable Blender 5.3 source; MIT.
+icon.svg: original arch-and-coin game icon; MIT.
+oldstreet.wav: original additive-synthesis pentatonic-inspired short motif, 16 seconds, mono22050Hz; MIT. Loop; playback optional.
+chime.wav: original synthesized confirmation sound, 0.48 seconds, mono22050Hz; MIT. No exclusive audio-only information.
+NotoSansTC.ttf: Daxi TC Semibold, modified subset of Google Fonts Noto Sans TC, instantiated wght600. SIL OFL1.1; OFL.txt. https://github.com/google/fonts/tree/main/ofl/notosanstc
+questions.json: original Traditional Chinese educational scenarios; MIT. Fictional teaching prices; no actual shop endorsements.
+
+No protected characters, models, music or story from Little Nightmares were used. The reference influenced side-view environmental presentation only.

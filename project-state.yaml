@@ -1,0 +1,26 @@
+project_id: daxi-money-adventure
+mode: continuous
+current_phase: release-verification
+requirements_version: 1.0.0
+gate_status: delegated
+dt_note: "User delegated all remaining choices and requested final delivery."
+dt_handoff: approved
+sdlc_release: approved
+final_acceptance: pending
+confirmed:
+  - "國小四年級、繁體中文、側視探索、學習優先"
+  - "四站各25分、買家與賣家、暖色紙雕、Godot與Blender"
+  - "2026-12-01 使用者授權全部自行選擇，無須再詢問方案"
+  - "公開部署到 tschph085-maker/1123Game3 的 GitHub Pages"
+assumptions:
+  - "單人練習，約20至30分鐘，免登入，無學生個資"
+  - "必要預算門檻為本次教學任務，非普遍財務規則"
+artifacts:
+  game: game/project.godot
+  art: blender/DaxiPaperTown.blend
+  web: docs/play/index.html
+  tests: tests/results.json
+known_limitations:
+  - "尚無真實四年級學生試玩或正式成效研究"
+  - "瀏覽器需WebGL2與WebAssembly；實體iPad尚未測試"
+  - "final_acceptance留待使用者實際收件，未代填人類驗收"
